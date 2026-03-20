@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: linear-gradient(to top, #000000, #1a1a1a);
+            font-family: Arial;
+            color: white;
+            text-align: center;
+        }
+
+        /* Shayari */
+        .shayari {
+            margin-top: 60px;
+            font-size: 20px;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #ffd1dc;
+        }
+
+        /* Eid Text */
+        h1 {
+            margin-top: 10px;
+            font-size: 28px;
+            color: #ff4d6d;
+        }
+
+        /* Envelope */
+        .envelope {
+            margin: 80px auto;
+            width: 150px;
+            height: 100px;
+            background: #ff4d6d;
+            position: relative;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .envelope:hover {
+            transform: scale(1.1);
+        }
+
+        /* Flap */
+        .envelope:before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            left: 0;
+            width: 0;
+            height: 0;
+            border-left: 75px solid transparent;
+            border-right: 75px solid transparent;
+            border-bottom: 50px solid #ff4d6d;
+        }
+
+        /* OPEN text on envelope */
+        .open-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            pointer-events: none;
+        }
+
+        /* Note Image */
+        #note {
+            display: none;
+            margin-top: 30px;
+        }
+
+        .note-img {
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px gold;
+        }
+
+        /* Message */
+        .message {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        /* Hearts */
+        .heart {
+            position: fixed;
+            color: red;
+            animation: fall 4s linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10%);
+            }
+
+            100% {
+                transform: translateY(110vh);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- SHAYARI -->
+    <div class="shayari">
+        "Chand raat ki roshni mein ek dua hai meri...
+        Khush rahe tu hamesha, yehi khwahish hai meri ❤️"
+        allah tumharare dil mae hamesha sirf muje rake"
+        ameen"
+    </div>
+
+    <h1>Eid Mubarak motu🌙❤️</h1>
+
+    <!-- ENVELOPE -->
+    <div class="envelope" onclick="openEidi()">
+        <span class="open-text">OPEN</span>
+    </div>
+
+    <!-- NOTE -->
+    <div id="note">
+        <img src="https://up.yimg.com/ib/th/id/OIP.5lA5i8bx0p5M93Shui22mAHaC6?pid=Api&rs=1&c=1&qlt=95&w=283&h=111"
+            class="note-img">
+        <div class="message">
+            💌 motu... yeh choti si Eidi sirf tumhare liye ❤️ 😊
+        </div>
+    </div>
+
+    <script>
+        function openEidi() {
+            document.getElementById("note").style.display = "block";
+
+            // hearts animation
+            for (let i = 0; i < 30; i++) {
+                let heart = document.createElement("div");
+                heart.className = "heart";
+                heart.innerHTML = "❤️";
+                heart.style.left = Math.random() * 100 + "vw";
+                document.body.appendChild(heart);
+            }
+        }
+    </script>
+
+</body>
+
+</html>
